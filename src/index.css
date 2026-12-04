@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #0C0C0E;
+    --bg-secondary: #16161B;
+    --text-primary: #F9F7F2;
+    --text-secondary: #B0AAA0;
+    --accent-gold: #E5C483;
+    --border-gold: rgba(229, 196, 131, 0.2);
+  }
+
+  .light {
+    --bg-primary: #FAF8F5;
+    --bg-secondary: #FFFFFF;
+    --text-primary: #1F1E1D;
+    --text-secondary: #63615C;
+    --accent-gold: #B68D40;
+    --border-gold: rgba(182, 141, 64, 0.25);
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Luxury Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #0C0C0E;
+}
+.light ::-webkit-scrollbar-track {
+  background: #F4EFE6;
+}
+::-webkit-scrollbar-thumb {
+  background: #C5A059;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E5C483;
+}
+
+/* 3D Perspective Card Support */
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.perspective-1500 {
+  perspective: 1500px;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+/* Luxury Shimmer Glow */
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FFF0D0 0%, #E5C483 35%, #C5A059 70%, #F5DEB3 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 15px rgba(229, 196, 131, 0.15), inset 0 0 15px rgba(229, 196, 131, 0.05);
+}
+
+.gold-border-glow:hover {
+  box-shadow: 0 0 25px rgba(229, 196, 131, 0.3), inset 0 0 20px rgba(229, 196, 131, 0.1);
+}
+
+/* Luxury Glassmorphism */
+.glass-luxury {
+  background: rgba(22, 22, 27, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(229, 196, 131, 0.15);
+}
+
+.light .glass-luxury {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(197, 160, 89, 0.25);
+}
+
